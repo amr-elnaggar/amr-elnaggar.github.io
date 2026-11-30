@@ -71,3 +71,8 @@ main{padding:0 22px}section{padding-top:56px}
 .hero h2{font-size:36px}h2{font-size:28px}
 .stats,.grid,.work,.creds{grid-template-columns:1fr}
 .cta{padding:30px 24px}}
+.tl .it ul{margin:0 0 6px;padding-left:20px;color:#44514f;font-size:15px;max-width:68ch}.tl .it li{margin:4px 0}
+.tl h5{margin:14px 0 4px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--clay)}
+.sub{font-family:"Playfair Display",serif;font-size:26px;margin:46px 0 10px}
+.hl ul{padding-left:20px;color:#33403e;max-width:68ch}.hl li{margin:6px 0}
+.cred{display:block}
